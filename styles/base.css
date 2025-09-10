@@ -1,0 +1,163 @@
+/* ---------- CSS RESET (minimal) ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------- GLOBAL TOKENS ---------- */
+:root {
+    --clr-bg: #f5f7fa;
+    --clr-head: #004d40;
+    --clr-text: #212121;
+    --clr-link: #00796b;
+    --clr-link-hover: #004d40;
+    --max-width: 1400px;
+    --radius: 8px;
+    --shadow: 0 2px 6px rgba(0, 0, 0, .08);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--clr-text);
+    background: var(--clr-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: var(--clr-head);
+    color: #fff;
+    padding: 0.05rem 1.25rem;
+}
+
+#course-title {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: .75rem;
+}
+
+nav {
+    background: #212121;
+    display: flex;
+    justify-content: space-around;
+    gap: 1.5rem;
+    transition: all 0.3s ease;
+    margin: 0 -1.25rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: .35rem .5rem;
+    border-radius: var(--radius);
+    transition: background .25s;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, .15);
+}
+
+/* ---------- MAIN ---------- */
+main {
+    flex: 1;
+    max-width: var(--max-width);
+    margin: 0.1rem auto;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+main h1 {
+    margin-bottom: 0.1rem;
+    text-align: center;
+}
+
+/* Holy-Grail two-column grid */
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+    background: #fff;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 0.5rem;
+}
+
+.card h2 {
+    text-align: center;
+    background: #004d40;
+    margin-bottom: 1rem;
+    padding: .2rem 2rem;
+    color: white;
+    border-radius: 8px 8px 0 0;
+
+}
+
+.card h3 {
+    text-align: center;
+    margin: 1.25rem 0 .5rem;
+    color: var(--clr-head);
+}
+
+/* =====  portrait right / flag left  ===== */
+.card img:nth-of-type(1) {
+    /* 1st image = portrait */
+    width: 16%;
+    float: right;
+    height: auto;
+    margin: 0 0 .5rem 1rem;
+    /* swap side spacing */
+}
+
+.card img:nth-of-type(2) {
+    /* 2nd image = flag */
+    width: 20%;
+    float: left;
+    height: auto;
+    margin: 0 1rem .5rem 0;
+}
+
+.card ul {
+    overflow: hidden;
+    list-style: none;
+    padding-left: 0;
+}
+
+.card li+li {
+    margin-top: .10rem;
+}
+
+.card a {
+    color: var(--clr-link);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: var(--clr-head);
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    font-size: .875rem;
+    margin: -0.1rem;
+    margin-bottom: 1rem;
+}
+
+
