@@ -1,4 +1,5 @@
-/* ---------- CSS RESET (minimal) ---------- */
+/* ---- CSS RESET ----- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 *,
 *::before,
 *::after {
@@ -50,7 +51,7 @@ nav {
     justify-content: space-around;
     gap: 1.5rem;
     transition: all 0.3s ease;
-    margin: 0 -1.25rem;
+    margin: 0;
 }
 
 nav a {
@@ -59,7 +60,9 @@ nav a {
     font-weight: 500;
     padding: .35rem .5rem;
     border-radius: var(--radius);
-    transition: background .25s;
+    will-change: transform;
+    transition: background .25s, transform .25s;
+    transform: translateY(-2px); /* subtle lift, still < 3 px */
 }
 
 nav a:hover {
